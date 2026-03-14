@@ -1,0 +1,58 @@
+body{
+background:#f4f6f9;
+font-family:Arial;
+}
+
+/* animation */
+
+.fade-in{
+animation:fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* cards */
+
+.card-box{
+background:white;
+margin:10px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card-box:hover{
+transform:scale(1.05);
+}
+
+/* event boxes */
+
+.event-box{
+background:white;
+padding:20px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* forms */
+
+.form-box{
+max-width:500px;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
